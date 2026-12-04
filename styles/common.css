@@ -1,3 +1,13 @@
+@font-face {
+    font-family: "header-font";
+    src: url(../fonts/ZenDots-Regular.woff2);
+}
+
+@font-face {
+    font-family: "regular-font";
+    src: url(../fonts/UnicaOne-Regular.woff2);
+}
+
 * {
     box-sizing: border-box;
 }
@@ -17,10 +27,11 @@ body {
     padding: 16px;
     width: 100%;
     text-align: center;
+    font-family: header-font;
 }
 
 .header-title {
-    font-size: 2.5rem;
+    font-size: 2.3rem;
     color: rgb(0, 0, 0)
 }
 
@@ -48,15 +59,18 @@ body {
 
 .playerDisplay, .computerDisplay {
     font-size: 2.3rem;
+    font-family: regular-font;
 }
 
 .resultDisplay {
     font-size: 4.0rem;
     margin: 30px 0;
+    font-family: regular-font;
 }
 
 .scoreDisplay {
     font-size: 2rem;
+    font-family: regular-font;
 }
 
 .greenText, .playerScoreDisplay {
@@ -68,6 +82,11 @@ body {
 }
 
  @media screen and (min-width: 600px) {
+
+    .header-title {
+        font-size: 3rem;
+    }
+
     .choices button {
         font-size: 10rem;
     }
