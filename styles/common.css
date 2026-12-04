@@ -9,6 +9,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    width: 100%;
 }
 
 .header {
@@ -26,11 +27,14 @@ body {
 .choices {
     padding: 16px;
     margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
 .choices button {
     font-size: 5.0rem;
-    min-width: 160px;
+    min-width: 125px;
     margin: 0 10px;
     border-radius: 250px;
     background-color: rgb(66, 20, 20);
@@ -43,7 +47,7 @@ body {
 }
 
 .playerDisplay, .computerDisplay {
-    font-size: 2.5rem;
+    font-size: 2.3rem;
 }
 
 .resultDisplay {
@@ -62,3 +66,17 @@ body {
 .redText, .computerScoreDisplay {
     color: rgb(235, 8, 8);
 }
+
+ @media screen and (min-width: 600px) {
+    .choices button {
+        font-size: 10rem;
+    }
+
+    .playerDisplay, .computerDisplay {
+        font-size: 5rem;
+    }
+
+    .scoreDisplay {
+        font-size: 5rem;
+    }
+ }
